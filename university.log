@@ -1,0 +1,29 @@
+2026-07-21 15:06:56,792 ERROR Error: invalid literal for int() with base 10: 'python -u "c:\\Users\\HP\\OneDrive\\Desktop\\TrainingMR_python\\day3\\4-univ_logging_try_catch.py"'
+2026-07-21 15:06:59,534 WARNING No universities found.
+2026-07-21 15:07:26,635 ERROR add_university() missing 1 required positional argument: 'student_list'
+2026-07-21 15:07:45,322 ERROR add_university() missing 1 required positional argument: 'student_list'
+2026-07-21 15:07:47,676 ERROR name 'view_all_universities' is not defined
+2026-07-21 15:10:05,778 ERROR add_university() missing 1 required positional argument: 'student_list'
+2026-07-21 15:10:16,131 ERROR add_university() missing 1 required positional argument: 'student_list'
+2026-07-21 15:10:17,323 WARNING No universities found.
+2026-07-21 15:13:27,227 INFO University with ID 101 added successfully.
+2026-07-21 15:13:43,113 INFO University with ID 123 added successfully.
+2026-07-21 15:13:46,561 INFO Displayed University ID: 101
+2026-07-21 15:13:46,561 INFO Displayed University ID: 123
+2026-07-21 15:31:41,195 INFO University with ID 1 added successfully.
+2026-07-21 15:31:59,872 WARNING University with ID 1 already exists.
+2026-07-21 15:32:04,511 INFO Displayed University ID: 1
+2026-07-21 15:32:37,991 INFO Student udit added to University 1.
+2026-07-21 15:32:42,262 INFO Displayed University ID: 1
+2026-07-21 15:37:46,666 ERROR ValueError: Invalid menu choice.
+2026-07-21 15:38:28,171 INFO University with ID 1 added successfully.
+2026-07-21 15:38:59,859 INFO University with ID 2 added successfully.
+2026-07-21 15:39:02,220 INFO Displayed University ID: 1
+2026-07-21 15:39:02,220 INFO Displayed University ID: 2
+2026-07-21 15:39:33,904 WARNING University with ID 101 not found.
+2026-07-21 15:40:09,456 INFO Student akanksha added to University 2.
+2026-07-21 15:40:38,382 INFO Student shreya added to University 1.
+2026-07-21 15:40:40,073 INFO Displayed University ID: 1
+2026-07-21 15:40:40,073 INFO Displayed University ID: 2
+2026-07-21 16:08:46,155 ERROR Invalid input while adding student.
+2026-07-21 16:09:07,991 INFO Student asksks added to University 1.

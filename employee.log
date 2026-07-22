@@ -1,0 +1,9 @@
+2026-07-21 11:41:21,348 - INFO - Employee added: ID=101, Name=Cheshta, Designation=Developer
+2026-07-21 11:41:48,142 - INFO - Displayed employee list.
+2026-07-21 11:44:57,611 - INFO - Employee added: ID=105, Name=Shreya, Designation=Graphic designer
+2026-07-21 11:45:04,253 - INFO - Program exited.
+2026-07-21 11:47:47,126 - INFO - Employee added: ID=105, Name=abc, Designation=Graphic designer
+2026-07-21 11:47:49,017 - INFO - Program exited.
+2026-07-21 12:00:51,691 - WARNING - Invalid index entered while adding employee.
+2026-07-21 12:02:10,138 - INFO - Employee added: ID=101, Name=abcd, Designation=ai engineer
+2026-07-21 13:07:09,275 - ERROR - ValueError: Non-numeric input entered.
